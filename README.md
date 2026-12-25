@@ -6,12 +6,34 @@ Building native **Apple/Swift** apps, **evaluation-first ML pipelines**, and **s
 
 ---
 
-### Flagship Projects — Start with **Crosstown**
+### Flagship Projects — Start with [Crosstown](https://github.com/zorral0/crosstown)
 
-- **[Crosstown](https://github.com/zorral0/crosstown)** — Multimodal transit trip planner & spatial-equity study across the Greater Toronto Area (`382,252` OpenTripPlanner travel-time grids, `10` GTFS feeds, stdlib GTFS-RT protobuf filters, StatCan SAM `ρ = 0.94`). *([Demo Video](https://youtu.be/27i7GXmW1PI))*
-- **[Chalk](https://github.com/zorral0/chalk)** — Zero-server, local-first native iOS & watchOS running/strength tracker (`24.8K` LOC Swift, `213` tests, zero-copy streaming Zip64/XML/FIT import, LZFSE WatchConnectivity sync, `188` procedural Swift exercise illustrations).
-- **[Corduroy](https://github.com/zorral0/corduroy)** — Native iOS & watchOS ski/snowboard tracker (`23.4K` LOC Swift, `151` tests, 4-state Viterbi HMM run/lift detection matching `26/26` Tremblant segments, SceneKit/ARKit GeoTIFF HTTP Range streaming, offline OSM Dijkstra routing).
-- **[Contrail](https://github.com/zorral0/contrail)** — Native macOS, iOS & iPadOS flight tracker (`18.5K` LOC Swift, `100` tests, `1.45 MB` zlib offline timetable/route packs, van Wijk–Nuij 3D globe camera, serverless `NSFileCoordinator` sync).
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/zorral0/crosstown"><strong>Crosstown</strong></a> — Multimodal GTA Transit &amp; Equity<br/>
+      <a href="https://github.com/zorral0/crosstown"><img src="https://raw.githubusercontent.com/zorral0/crosstown/main/docs/screenshot.png" alt="Crosstown" width="100%"/></a><br/>
+      <sub><code>382,252</code> OpenTripPlanner grids · <code>10</code> GTFS feeds · protobuf filters · StatCan SAM <code>ρ = 0.94</code> · <a href="https://youtu.be/27i7GXmW1PI">Demo</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/zorral0/contrail/main/docs/icon.png" width="20" align="absmiddle"/> <a href="https://github.com/zorral0/contrail"><strong>Contrail</strong></a> — macOS &amp; iOS Flight Tracker<br/>
+      <a href="https://github.com/zorral0/contrail"><img src="https://raw.githubusercontent.com/zorral0/contrail/main/docs/04_macos_globe.png" alt="Contrail" width="100%"/></a><br/>
+      <sub><code>18.5K</code> LOC Swift · <code>100</code> tests · <code>1.45 MB</code> zlib packs · 3D globe camera · <a href="https://github.com/zorral0/contrail/releases/tag/v1.0">1080p Video</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/zorral0/chalk/main/docs/icon.png" width="20" align="absmiddle"/> <a href="https://github.com/zorral0/chalk"><strong>Chalk</strong></a> — iOS &amp; watchOS Fitness Tracker<br/>
+      <a href="https://github.com/zorral0/chalk"><img src="https://raw.githubusercontent.com/zorral0/chalk/main/docs/01_watch_metrics.png" alt="Chalk" width="100%"/></a><br/>
+      <sub><code>24.8K</code> LOC Swift · <code>213</code> tests · Zip64/XML/FIT streamer · LZFSE Watch sync · <a href="https://github.com/zorral0/chalk/releases/tag/v1.0">1080p Video</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/zorral0/corduroy/main/docs/icon.png" width="20" align="absmiddle"/> <a href="https://github.com/zorral0/corduroy"><strong>Corduroy</strong></a> — iOS &amp; watchOS Ski Tracker<br/>
+      <a href="https://github.com/zorral0/corduroy"><img src="https://raw.githubusercontent.com/zorral0/corduroy/main/docs/02_3d_replay.png" alt="Corduroy" width="240"/></a><br/>
+      <sub><code>23.4K</code> LOC Swift · <code>151</code> tests · 4-state Viterbi HMM (<code>26/26</code> segments) · ARKit 3D · <a href="https://github.com/zorral0/corduroy/releases/tag/v1.0">1080p Video</a></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
