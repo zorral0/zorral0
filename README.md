@@ -10,7 +10,7 @@ Building native Apple apps and transit tools in Toronto.
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/zorral0/crosstown"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zorral0/crosstown/main/docs/icon_dark.png?v=3" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zorral0/crosstown/main/docs/icon.png?v=3" /><img src="https://raw.githubusercontent.com/zorral0/crosstown/main/docs/icon.png?v=3" alt="Crosstown icon" width="28" /></picture></a> &nbsp;<a href="https://github.com/zorral0/crosstown"><strong>Crosstown</strong></a><br/><br/>
-      <a href="https://github.com/zorral0/crosstown"><img src="https://raw.githubusercontent.com/zorral0/crosstown/main/docs/hero.png?v=2" alt="Crosstown" width="100%" /></a><br/>
+      <a href="https://github.com/zorral0/crosstown"><img src="https://raw.githubusercontent.com/zorral0/crosstown/main/docs/hero.png?v=3" alt="Crosstown" width="100%" /></a><br/>
       <sub>Compares GTA transit, park-and-ride, and bike-and-ride trips by travel time and real cost, alongside a transit-access equity study. <a href="https://github.com/zorral0/crosstown/releases/tag/v1.0">Video</a> · <a href="https://youtu.be/27i7GXmW1PI">Demo</a></sub>
     </td>
     <td width="50%" valign="top">
