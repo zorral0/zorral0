@@ -27,7 +27,7 @@ Building native Apple apps and transit tools in Toronto.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/zorral0/corduroy"><img src="https://raw.githubusercontent.com/zorral0/corduroy/main/docs/icon.png?v=2" alt="Corduroy icon" width="28" /></a> &nbsp;<a href="https://github.com/zorral0/corduroy"><strong>Corduroy</strong></a><br/><br/>
-      <a href="https://github.com/zorral0/corduroy"><img src="https://raw.githubusercontent.com/zorral0/corduroy/main/docs/hero.png?v=2" alt="Corduroy" width="100%" /></a><br/>
+      <a href="https://github.com/zorral0/corduroy"><img src="https://raw.githubusercontent.com/zorral0/corduroy/main/docs/hero.png?v=3" alt="Corduroy" width="100%" /></a><br/>
       <sub>Native iPhone and Apple Watch ski tracker with automatic run/lift detection, 3D terrain replay, and offline trail routing. <a href="https://github.com/zorral0/corduroy/releases/tag/v1.0">Video</a></sub>
     </td>
   </tr>
